@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+/tracking-guard-store.json
+/tracking-guard-store.json.bak
+/tracking-guard-store.json.tmp
+/ebay-tracking-upload.csv
+/excluded-rows.csv
+/report.html
+.DS_Store

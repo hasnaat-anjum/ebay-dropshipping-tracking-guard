@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eBay Dropshipping Tracking Guard - report 2026-12-25</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+         margin: 0; background: #f4f6fb; color: #16213a; }
+  header { background: #0a1931; color: #ffffff; padding: 28px 32px; }
+  header h1 { margin: 0 0 6px; font-size: 26px; }
+  header p { margin: 0; color: #ffc400; }
+  main { max-width: 960px; margin: 24px auto; padding: 0 16px 40px; }
+  .cards { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+  .card { background: #ffffff; border-radius: 10px; padding: 16px 20px;
+           box-shadow: 0 1px 4px rgba(10,25,49,.12); min-width: 150px; }
+  .card .num { font-size: 30px; font-weight: 700; }
+  .card .lbl { color: #5a6a86; font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; background: #ffffff;
+           border-radius: 10px; overflow: hidden;
+           box-shadow: 0 1px 4px rgba(10,25,49,.12); margin-bottom: 24px; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #e3e9f4;
+            vertical-align: top; font-size: 14px; }
+  h2 { font-size: 19px; margin: 26px 0 10px; }
+  .sev-critical td:first-child { color: #b00020; font-weight: 700; }
+  .sev-warning td:first-child { color: #b26a00; font-weight: 700; }
+  .sev-info td:first-child { color: #31517f; font-weight: 700; }
+  footer { color: #5a6a86; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>eBay Dropshipping Tracking Guard</h1>
+  <p>Validate tracking before you upload &bull; Protect your Top Rated rate</p>
+</header>
+<main>
+  <div class="cards">
+    <div class="card"><div class="num">42.9%</div>
+      <div class="lbl">Valid-tracking rate (threshold 95%)</div></div>
+    <div class="card"><div class="num">14</div>
+      <div class="lbl">Orders checked</div></div>
+    <div class="card"><div class="num">4</div>
+      <div class="lbl">Critical alerts</div></div>
+    <div class="card"><div class="num">4</div>
+      <div class="lbl">Warnings</div></div>
+  </div>
+  <h2>Headline numbers</h2>
+  <table><tr><th>Orders checked</th><td>14</td></tr><tr><th>Tracking rows</th><td>13 (12 matched, 1 unmatched)</td></tr><tr><th>Orders missing tracking</th><td>2</td></tr><tr><th>Valid tracking on time</th><td>6 orders</td></tr><tr><th>Pending (can still count)</th><td>2 orders</td></tr><tr><th>Failed (can no longer count)</th><td>6 orders</td></tr><tr><th>Valid-tracking rate</th><td>42.9% (Top Rated threshold 95%)</td></tr><tr><th>More valid uploads needed</th><td>8 - not reachable from pending orders in this set</td></tr><tr><th>Projected rate (best / worst)</th><td>57.1% / 42.9%</td></tr><tr><th>Alerts</th><td>4 critical, 4 warning, 1 info</td></tr></table>
+  <h2>Alerts (most severe first)</h2>
+  <table><tr><th>Severity</th><th>Order</th><th>Problem and fix</th></tr><tr class='sev-critical'><td>CRITICAL</td><td>1008, 1009</td><td>Tracking number 9205590164917312754098 is used on 2 orders (1008, 1009). eBay treats a reused number as invalid tracking for every order after the first.<br><em>Fix: Ask the supplier which order this number really belongs to and get a separate tracking number for each other order. Do not upload it twice.</em></td></tr><tr class='sev-critical'><td>CRITICAL</td><td>1006</td><td>Order 1006: &#x27;9.40011E+21&#x27; is Excel scientific notation: the spreadsheet converted the tracking number to a number and the original digits are lost. This cannot be recovered - re-export the supplier file with the tracking column formatted as Text, or ask the supplier for the number again.<br><em>Fix: Get a corrected tracking number from the supplier; do not upload this one.</em></td></tr><tr class='sev-critical'><td>CRITICAL</td><td>1013</td><td>Order 1013: Sequential digits (123456789...) - a placeholder, not a real number. Ask the supplier for the real tracking number.<br><em>Fix: Get a corrected tracking number from the supplier; do not upload this one.</em></td></tr><tr class='sev-critical'><td>CRITICAL</td><td>1011</td><td>Order 1011 has no tracking and its handling deadline was 2026-12-23.<br><em>Fix: Upload valid tracking immediately if the parcel shipped; if it has not shipped, message the buyer before eBay penalises the order.</em></td></tr><tr class='sev-warning'><td>WARNING</td><td>1007</td><td>Order 1007: Amazon Logistics number TBA123456789012 may not carrier-validate on eBay and may not count toward your valid-tracking rate.<br><em>Fix: Ask the supplier to ship with USPS/UPS/FedEx, or upload a carrier number for the final-mile leg if one exists.</em></td></tr><tr class='sev-warning'><td>WARNING</td><td>1010</td><td>Order 1010: supplier declared USPS but 1Z6R7T220421987650 is shaped like UPS. Uploading under the wrong carrier can fail validation.<br><em>Fix: Upload it as UPS, or confirm the carrier with the supplier.</em></td></tr><tr class='sev-warning'><td>WARNING</td><td>1012</td><td>Order 1012: valid tracking 9405511899562847391024 was shipped/uploaded 2026-12-24, after the handling deadline 2026-12-22. It will not count toward the valid-tracking rate.<br><em>Fix: Still upload it (buyers need tracking), and shorten handling time or chase this supplier earlier next time.</em></td></tr><tr class='sev-warning'><td>WARNING</td><td>9999</td><td>Tracking 9374889674091234567812 references order 9999, which is not in the imported orders.<br><em>Fix: Check for a typo in the order ID, or import the orders file that contains this order before uploading.</em></td></tr><tr class='sev-info'><td>INFO</td><td>1014</td><td>Order 1014 has no tracking yet (deadline 2026-12-28).<br><em>Fix: Upload tracking as soon as the supplier ships.</em></td></tr></table>
+  <h2>Orders</h2>
+  <table><tr><th>Order</th><th>Status</th><th>Deadline</th><th>Tracking</th></tr><tr><td>1001</td><td>valid_on_time</td><td>2026-12-23</td><td>9400111899562847391057</td></tr><tr><td>1002</td><td>valid_on_time</td><td>2026-12-23</td><td>1Z8A2F419031234564</td></tr><tr><td>1003</td><td>valid_on_time</td><td>2026-12-24</td><td>784512963042</td></tr><tr><td>1004</td><td>valid_on_time</td><td>2026-12-24</td><td>LX123456785CN</td></tr><tr><td>1005</td><td>valid_on_time</td><td>2026-12-25</td><td>RR876543216GB</td></tr><tr><td>1006</td><td>failed</td><td>2026-12-23</td><td>9.40011E+21</td></tr><tr><td>1007</td><td>failed</td><td>2026-12-24</td><td>TBA123456789012</td></tr><tr><td>1008</td><td>failed</td><td>2026-12-23</td><td>9205590164917312754098</td></tr><tr><td>1009</td><td>failed</td><td>2026-12-23</td><td>9205590164917312754098</td></tr><tr><td>1010</td><td>valid_on_time</td><td>2026-12-24</td><td>1Z6R7T220421987650</td></tr><tr><td>1011</td><td>failed</td><td>2026-12-23</td><td>-</td></tr><tr><td>1012</td><td>failed</td><td>2026-12-22</td><td>9405511899562847391024</td></tr><tr><td>1013</td><td>pending</td><td>2026-12-25</td><td>123456789012</td></tr><tr><td>1014</td><td>pending</td><td>2026-12-28</td><td>-</td></tr></table>
+  <footer>Checked on 2026-12-25. Format validation cannot guarantee a
+  carrier scan; always confirm current eBay policy.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+eBay orders export - December 2026 (demo data, not real orders)
+
+Order Number,Item Number,Custom label (SKU),Item Title,Buyer,Sale Date,Handling Days,Transaction ID
+1001,356001001001,SKU-LED-01,LED Strip Lights 5m USB,buyer_alpha,2026-12-21,2,TXN1001
+1002,356001001002,SKU-MUG-02,Enamel Camping Mug 350ml,buyer_bravo,2026-12-21,2,TXN1002
+1003,356001001003,SKU-BAG-03,Canvas Tote Bag Large,buyer_charlie,2026-12-22,2,TXN1003
+1004,356001001004,SKU-PHN-04,Phone Stand Aluminium Foldable,buyer_delta,2026-12-22,2,TXN1004
+1005,356001001005,SKU-TEA-05,Loose Leaf Tea Sampler Box,buyer_echo,2026-12-23,2,TXN1005
+1006,356001001006,SKU-LMP-06,USB Desk Lamp Dimmable,buyer_foxtrot,2026-12-21,2,TXN1006
+1007,356001001007,SKU-TOY-07,Plush Dinosaur 40cm,buyer_golf,2026-12-22,2,TXN1007
+1008,356001001008,SKU-HAT-08,Baseball Cap Adjustable,buyer_hotel,2026-12-21,2,TXN1008
+1009,356001001009,SKU-SCK-09,Thermal Socks 3 Pairs,buyer_india,2026-12-21,2,TXN1009
+1010,356001001010,SKU-BTL-10,Insulated Steel Bottle 750ml,buyer_juliet,2026-12-22,2,TXN1010
+1011,356001001011,SKU-KEY-11,Mechanical Keyboard Keycaps,buyer_kilo,2026-12-21,2,TXN1011
+1012,356001001012,SKU-PLT-12,Plant Pot Ceramic Set of 3,buyer_lima,2026-12-18,2,TXN1012
+1013,356001001013,SKU-CBL-13,Braided USB-C Cable 2m,buyer_mike,2026-12-23,2,TXN1013
+1014,356001001014,SKU-NTB-14,A5 Dotted Notebook Hardcover,buyer_november,2026-12-24,2,TXN1014

@@ -1,0 +1,8 @@
+"Shipping Status","Order Number","Item Number","Item Title","Custom label (SKU)","Transaction ID","Shipping Carrier Used","Tracking Number","FeedbackType","Feedback"
+"Shipped","1001","356001001001","LED Strip Lights 5m USB","SKU-LED-01","TXN1001","USPS","9400111899562847391057","",""
+"Shipped","1002","356001001002","Enamel Camping Mug 350ml","SKU-MUG-02","TXN1002","UPS","1Z8A2F419031234564","",""
+"Shipped","1003","356001001003","Canvas Tote Bag Large","SKU-BAG-03","TXN1003","FedEx","784512963042","",""
+"Shipped","1004","356001001004","Phone Stand Aluminium Foldable","SKU-PHN-04","TXN1004","Other","LX123456785CN","",""
+"Shipped","1005","356001001005","Loose Leaf Tea Sampler Box","SKU-TEA-05","TXN1005","Royal Mail","RR876543216GB","",""
+"Shipped","1010","356001001010","Insulated Steel Bottle 750ml","SKU-BTL-10","TXN1010","UPS","1Z6R7T220421987650","",""
+"Shipped","1012","356001001012","Plant Pot Ceramic Set of 3","SKU-PLT-12","TXN1012","USPS","9405511899562847391024","",""
